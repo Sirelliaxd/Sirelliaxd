@@ -85,11 +85,22 @@
 
 ![HackTheBox](https://img.shields.io/badge/-HackTheBox-%239FEF00?style=for-the-badge&logo=hackthebox&logoColor=white) - `@Stellasobased`
 
+<div>
+<a href="https://wdgwars.pl/">
+<img src="https://wdgwars.pl/card/6280-RYWZH62E.svg" alt="WDGWars card" width="480" height="200" align="left">
+</a>
 
-[![WDGWars](https://wdgwars.pl/card/6280-RYWZH62E.svg?variant=compact)](https://wdgwars.pl/)
+<a href="https://wigle.net">
+<img border="0" src="https://wigle.net/bi/QlZM_7V3Es5ULop99H0+4A.png" align="right"><br><rb>
+</a> <br><br>
+<br><br><br>
+</div>
+
+<br>
+<br>
 
 <div align="center">
-<br><img src="https://64.media.tumblr.com/38b090074c6e9a8f73616fef4bd9f1a9/4160be3cc2b84620-e7/s400x600/ea01d196938f5187693cc61f84f732bbc035c814.gifv" align="center">
+<br><br><br><img src="https://64.media.tumblr.com/38b090074c6e9a8f73616fef4bd9f1a9/4160be3cc2b84620-e7/s400x600/ea01d196938f5187693cc61f84f732bbc035c814.gifv" align="center">
 </div><br>
 
 <br><br>
